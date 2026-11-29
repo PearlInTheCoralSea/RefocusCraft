@@ -1,7 +1,5 @@
 <h1 align="center">RefocusCraft: Unified Video Refocusing<br>via CoC-Guided State Transitions</h1>
 
-<p align="center"><strong>CVPR 2027 Submission</strong></p>
-
 <p align="center">
   <a href="https://refocuscraft.github.io/"><strong>Project Page</strong></a>
   &nbsp;|&nbsp;
